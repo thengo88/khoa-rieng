@@ -1,0 +1,21 @@
+# Build
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# MSIX / đóng gói
+packaging/out/
+packaging/obj/
+*.msix
+*.msixupload
+*.appx
+*.appxupload
+*.pfx
+*.cer
+
+# Hệ điều hành
+Thumbs.db
+desktop.ini
+.DS_Store

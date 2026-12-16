@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <AssemblyName>KhoaRieng</AssemblyName>
+    <RootNamespace>LockWin</RootNamespace>
+    <Version>1.3.0</Version>
+    <Product>Khóa Riêng</Product>
+    <Company>thengo88</Company>
+    <Copyright>Copyright © 2026 thengo88</Copyright>
+    <Description>Khóa ứng dụng, tệp và thư mục trên Windows bằng mật khẩu</Description>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="app.ico" LogicalName="LockWin.app.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="System.Windows.Forms" />
+    <Using Include="System.Drawing" />
+  </ItemGroup>
+
+</Project>

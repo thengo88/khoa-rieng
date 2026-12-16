@@ -1,0 +1,9 @@
+Copyright (c) 2026 thengo88. All rights reserved.
+
+Khóa Riêng - proprietary software.
+
+This source code is published for reference and development purposes.
+You may not redistribute, sublicense, or publish modified versions
+without written permission from the copyright holder.
+
+See EULA.md for the end-user license terms.
