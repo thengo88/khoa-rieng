@@ -1,5 +1,8 @@
 ﻿param(
-    [string]$Publisher = "CN=thengo88",
+    # Các giá trị mặc định lấy từ Partner Center > Khóa Riêng (9N17D8P7SFGQ) > Product identity.
+    [string]$IdentityName = "Mrth.KhaRing",
+    [string]$Publisher = "CN=FE3EC079-E35B-4A92-B21B-9E08D419AD96",
+    [string]$PublisherDisplayName = "Mr thể",
     [string]$Version = "1.3.0.0",
     [string]$Runtime = "win-x64",
     [switch]$SelfContained = $true,
@@ -52,8 +55,11 @@ $xml = New-Object System.Xml.XmlDocument
 $xml.PreserveWhitespace = $true
 $xml.Load($manifestPath)
 $identity = $xml.SelectSingleNode('/*[local-name()="Package"]/*[local-name()="Identity"]')
+$identity.SetAttribute('Name', $IdentityName)
 $identity.SetAttribute('Publisher', $Publisher)
 $identity.SetAttribute('Version', $Version)
+$pubDisplay = $xml.SelectSingleNode('/*[local-name()="Package"]/*[local-name()="Properties"]/*[local-name()="PublisherDisplayName"]')
+if ($pubDisplay) { $pubDisplay.InnerText = $PublisherDisplayName }
 $xml.Save($manifestPath)
 
 # 4) Đóng gói MSIX.
